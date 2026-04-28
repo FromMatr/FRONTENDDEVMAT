@@ -1,0 +1,160 @@
+/* 
+  Estilos personalizados del sitio MovieReview Hub.
+  Bootstrap se encarga de gran parte del diseño responsive,
+  mientras este archivo mejora la apariencia visual.
+*/
+
+:root {
+  --main-dark: #111827;
+  --main-blue: #2563eb;
+  --soft-bg: #f3f4f6;
+  --card-radius: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--soft-bg);
+  color: #1f2937;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 56px;
+}
+
+/* Sección principal de bienvenida */
+.hero-section {
+  background: linear-gradient(135deg, #111827, #1d4ed8);
+  color: #ffffff;
+  padding: 90px 0;
+}
+
+.hero-section p {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* Títulos de sección */
+.section-title p {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* Tarjetas de película */
+.movie-card {
+  border: none;
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  height: 100%;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagen de la tarjeta */
+.movie-img {
+  height: 230px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Imagen del modal */
+.detail-img {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+}
+
+/* Limita visualmente la sinopsis en las tarjetas */
+.card-synopsis {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 72px;
+}
+
+/* Insignias */
+.genre-badge {
+  background-color: #e0ecff;
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+/* Panel de favoritas */
+.favorite-panel {
+  border-radius: var(--card-radius);
+}
+
+.favorite-item {
+  border-radius: 14px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 15px;
+  height: 100%;
+}
+
+.favorite-item h3 {
+  font-size: 1rem;
+}
+
+/* Comentarios */
+.comment-box {
+  background-color: #ffffff;
+  border-left: 5px solid var(--main-blue);
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 12px;
+}
+
+.comment-box small {
+  color: #6b7280;
+}
+
+/* Botones */
+.btn-primary {
+  background-color: var(--main-blue);
+  border-color: var(--main-blue);
+}
+
+.btn-primary:hover {
+  background-color: #1e40af;
+  border-color: #1e40af;
+}
+
+/* Responsive para móviles pequeños */
+@media (max-width: 575px) {
+  .hero-section {
+    padding: 60px 15px;
+  }
+
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .movie-img {
+    height: 200px;
+  }
+
+  .modal-body {
+    padding: 1rem;
+  }
+}
+
+/* Responsive para tablets */
+@media (min-width: 576px) and (max-width: 767px) {
+  .movie-img {
+    height: 220px;
+  }
+}
+
+/* Responsive para escritorio */
+@media (min-width: 768px) {
+  .hero-section {
+    padding: 110px 0;
+  }
+}
